@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ta-Te-Ti edición Mario</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="contenedor-juego">
+
+        <div class="titulo-juego">
+            <img src="hongo.png" alt="Hongo">
+            <h1>TA TE TI</h1>
+            <img src="estrella.png" alt="Estrella">
+        </div>
+
+        <div class="contenedor-turno">
+            <div class="indicador-jugador jugador-o jugador-activo">
+                <div class="icono-jugador">
+                    <img src="estrella.png" alt="Jugador Estrella">
+                </div>
+                <div class="marcador-turno">Tu Turno</div>
+            </div>
+            <div class="indicador-jugador jugador-x">
+                <div class="icono-jugador">
+                    <img src="hongo.png" alt="Jugador Hongo">
+                </div>
+            </div>
+        </div>
+        <div class="tablero" id="tablero">
+            <div class="celda" data-celda></div>
+            <div class="celda" data-celda></div>
+            <div class="celda" data-celda></div>
+            <div class="celda" data-celda></div>
+            <div class="celda" data-celda></div>
+            <div class="celda" data-celda></div>
+            <div class="celda" data-celda></div>
+            <div class="celda" data-celda></div>
+            <div class="celda" data-celda></div>
+        </div>
+    </div>
+
+    <div class="mensaje-ganador" id="mensajeGanador">
+        <div class="contenedor-ganador">
+            <img src="" alt="Ganador" class="imagen-ganador" data-imagen-ganador>
+            <div class="texto-mensaje-ganador" data-texto-mensaje-ganador></div>
+        </div>
+        <button id="botonReiniciar">Nueva Partida</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
